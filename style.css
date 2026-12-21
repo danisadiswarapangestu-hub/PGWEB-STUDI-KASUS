@@ -1,0 +1,129 @@
+:root {
+    --tj-green: #14532d;
+    --tj-green-dark: #0f3d21;
+    --tj-yellow: #eab308;
+    --tj-bg: #f6f7f5;
+    --tj-border: #dce2dc;
+}
+
+body {
+    background-color: var(--tj-bg);
+    color: #1f2937;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.navbar-tj {
+    background-color: #ffffff;
+    border-bottom: 3px solid var(--tj-green);
+}
+
+.navbar-tj .navbar-brand {
+    color: var(--tj-green);
+    letter-spacing: 0.3px;
+}
+
+.navbar-tj .nav-link {
+    color: #374151;
+    font-weight: 500;
+}
+
+.navbar-tj .nav-link:hover,
+.navbar-tj .nav-link.active {
+    color: var(--tj-green);
+    font-weight: 600;
+}
+
+.hero-section {
+    background-color: var(--tj-green);
+    color: #ffffff;
+    padding: 3.5rem 0;
+    border-bottom: 4px solid var(--tj-yellow);
+}
+
+.hero-preview {
+    background-color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.stat-strip {
+    background-color: #ffffff;
+    border: 1px solid var(--tj-border);
+    border-radius: 6px;
+}
+
+.stat-item {
+    padding: 1.25rem 1rem;
+}
+
+.stat-number {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--tj-green);
+    line-height: 1.2;
+}
+
+.info-panel {
+    background-color: #ffffff;
+    border: 1px solid var(--tj-border);
+    border-left: 4px solid var(--tj-green);
+    border-radius: 4px;
+    padding: 1.5rem;
+}
+
+.btn-tj {
+    background-color: var(--tj-yellow);
+    color: #111827;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-tj:hover {
+    background-color: #ca9a06;
+    color: #111827;
+}
+
+#map {
+    height: calc(100vh - 59px);
+    width: 100%;
+    z-index: 1;
+}
+
+.map-toolbar {
+    position: absolute;
+    top: 76px;
+    left: 60px;
+    z-index: 999;
+    background: #ffffff;
+    border: 1px solid var(--tj-border);
+    border-radius: 6px;
+    padding: 0.65rem 0.9rem;
+    min-width: 220px;
+}
+
+.legend-box {
+    background: #ffffff;
+    border: 1px solid var(--tj-border);
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 6px;
+    border: 2px solid #fff;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+    vertical-align: middle;
+}
+
+.table-card {
+    background-color: #ffffff;
+    border: 1px solid var(--tj-border);
+    border-radius: 6px;
+}
